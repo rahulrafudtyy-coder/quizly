@@ -1,0 +1,11 @@
+{
+  "name": "telegram-bot/webhook",
+  "description": "Telegram Bot using Webhook",
+  "type": "project",
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload": {
+    "files": ["index.php"]
+  }
+}
